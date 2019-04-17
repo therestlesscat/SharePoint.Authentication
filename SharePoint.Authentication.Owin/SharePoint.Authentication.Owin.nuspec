@@ -11,11 +11,11 @@
     <!--<iconUrl>http://ICON_URL_HERE_OR_DELETE_THIS_LINE</iconUrl>-->
     <requireLicenseAcceptance>true</requireLicenseAcceptance>
     <description>$description$</description>
-    <releaseNotes>Initial release of the library. Please check project url for details and its configuration.</releaseNotes>
+    <releaseNotes>Added more options to control token validation. Updated for to use new cache provider.</releaseNotes>
     <copyright>Copyright 2019</copyright>
     <tags>SharePoint SharePointOnline Authentication Owin WebAPI MVC</tags>
     <dependencies>
-      <dependency id="SharePoint.Authentication" version="1.0.0" />
+      <dependency id="SharePoint.Authentication" version="1.0.1" />
     </dependencies>
   </metadata>
 </package>
